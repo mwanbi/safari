@@ -1,0 +1,16 @@
+{
+  "name": "safari",
+  "short_name": "safari",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0ea5e9",
+  "description": "safari — Built with Web Copilot Studio",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
